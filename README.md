@@ -1,5 +1,6 @@
 # Modelos-de-Threads---PSC
 Atividade Prática: Comparação de Desempenho entre Modelos de Threads N:M e 1:1 Performance de Sistemas Ciberfísicos
+Autores: Alexandre Andrioli Tucci, Gustavo Delinski Tavares, João Victor Saboya Ribeiro de Carvalho
 
 ## Tabela com os tempos de execução para diferentes quantidades de threads
 <img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/58f3d8ef-4725-4a41-9ab6-4d3f451829d6" />
